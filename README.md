@@ -3,7 +3,8 @@
 Console banking system in Java demonstrating inheritance, method overriding, polymorphism, custom exceptions and constructor chaining.
 
 ## Run
-javac (Get-ChildItem *.java).Name
+
+javac *.java
 java BankApp
 
 ## Features
