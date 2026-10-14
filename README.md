@@ -4,8 +4,8 @@ Console banking system in Java demonstrating inheritance, method overriding, pol
 
 ## Run
 
-javac *.java
-java BankApp
+    javac *.java
+    java BankApp
 
 ## Features
 - Savings (min balance Rs. 1000, 4% interest) and Current (overdraft up to Rs. 5000) accounts
