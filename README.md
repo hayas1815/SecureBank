@@ -4,6 +4,18 @@ A console banking application in Java that stores everything in a MySQL database
 through JDBC. It demonstrates **Create, Read, Update and Delete (CRUD)** operations
 together with OOP concepts (inheritance, overriding, polymorphism, custom exceptions).
 
+## Quick start (for evaluators)
+
+Requirements: JDK 8+ and MySQL Server 8.x running on localhost:3306.
+
+Open a terminal in this folder and run:
+
+    javac BankApp.java
+    java -cp ".;lib/*" BankApp
+
+On Linux/macOS use `java -cp ".:lib/*" BankApp` instead.
+
+Enter your own MySQL user and password when asked. The program creates the `securebank` database and tables automatically, then shows the menu. The MySQL Connector/J driver is already included in the `lib` folder.
 ## Project structure
 
 | File | Purpose |
@@ -43,7 +55,7 @@ together with OOP concepts (inheritance, overriding, polymorphism, custom except
 ## Setup
 
 1. Install and start MySQL Server. Remember the root password.
-2. Put the connector in `lib`. In PowerShell, from the project folder:
+2. The connector is already included in `lib`. If the jar is missing, download it. In PowerShell, from the project folder:
 
 ```
 mkdir lib -Force
@@ -106,3 +118,4 @@ Shortfall: Rs. 2300
 - Closing an account pays out the remaining balance and permanently deletes the account
   and its transactions. An account in overdraft cannot be closed until the overdraft is cleared.
 - Your MySQL password is typed at start-up and is never stored in the code or the repository.
+
