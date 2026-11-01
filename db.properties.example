@@ -1,0 +1,6 @@
+# Optional. Copy this file to db.properties and edit it, so the app does not ask for the MySQL login.
+# db.properties is in .gitignore, so your password never goes to GitHub.
+host=localhost
+port=3306
+user=root
+password=your-mysql-password
